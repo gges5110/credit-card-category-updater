@@ -3,40 +3,47 @@
     "source": "Discover",
     "quarters": [
       {
-        "quarter": "2026-Q1",
-        "category": "Grocery Stores, Wholesale Clubs, and Select Streaming Services",
-        "status": "expired",
-        "startDate": "January 01, 2026",
-        "endDate": "March 31, 2026"
-      },
-      {
-        "quarter": "2026-Q2",
-        "category": "Restaurants and Home Improvement Stores",
-        "status": "expired",
-        "startDate": "April 01, 2026",
-        "endDate": "June 30, 2026"
-      },
-      {
-        "quarter": "2026-Q3",
-        "category": "Gas Stations, Transportation and Drug Stores",
-        "status": "expired",
-        "startDate": "July 01, 2026",
-        "endDate": "September 30, 2026"
-      },
-      {
         "quarter": "2026-Q4",
         "category": "Restaurants, Entertainment and Utilities",
         "status": "active",
         "startDate": "October 01, 2026",
         "endDate": "December 31, 2026"
+      },
+      {
+        "quarter": "2027-Q1",
+        "category": "Grocery Stores, Home Improvement Stores and Department Stores",
+        "status": "future",
+        "startDate": "January 01, 2027",
+        "endDate": "March 31, 2027"
+      },
+      {
+        "quarter": "2027-Q2",
+        "category": "Coming Soon",
+        "status": "future",
+        "startDate": "April 01, 2027",
+        "endDate": "June 30, 2027"
+      },
+      {
+        "quarter": "2027-Q3",
+        "category": "Coming Soon",
+        "status": "future",
+        "startDate": "July 01, 2027",
+        "endDate": "September 30, 2027"
+      },
+      {
+        "quarter": "2027-Q4",
+        "category": "Coming Soon",
+        "status": "future",
+        "startDate": "October 01, 2027",
+        "endDate": "December 31, 2027"
       }
     ],
-    "timestamp": "2026-11-26T18:42:14.480Z"
+    "timestamp": "2026-12-02T06:15:58.895Z"
   },
   "chase": {
     "source": "Chase Freedom",
     "quarters": [],
-    "timestamp": "2026-11-26T18:42:15.080Z"
+    "timestamp": "2026-12-02T06:16:01.971Z"
   },
-  "parseDate": "2026-11-26T18:42:15.080Z"
+  "parseDate": "2026-12-02T06:16:01.971Z"
 }
