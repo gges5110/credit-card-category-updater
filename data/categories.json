@@ -3,16 +3,9 @@
     "source": "Discover",
     "quarters": [
       {
-        "quarter": "2026-Q4",
-        "category": "Restaurants, Entertainment and Utilities",
-        "status": "expired",
-        "startDate": "October 01, 2026",
-        "endDate": "December 31, 2026"
-      },
-      {
         "quarter": "2027-Q1",
         "category": "Grocery Stores, Home Improvement Stores and Department Stores",
-        "status": "future",
+        "status": "active",
         "startDate": "January 01, 2027",
         "endDate": "March 31, 2027"
       },
@@ -38,12 +31,12 @@
         "endDate": "December 31, 2027"
       }
     ],
-    "timestamp": "2026-12-31T16:51:53.569Z"
+    "timestamp": "2027-01-01T16:58:57.361Z"
   },
   "chase": {
     "source": "Chase Freedom",
     "quarters": [],
-    "timestamp": "2026-12-31T16:51:54.176Z"
+    "timestamp": "2027-01-01T16:58:59.397Z"
   },
-  "parseDate": "2026-12-31T16:51:54.176Z"
+  "parseDate": "2027-01-01T16:58:59.397Z"
 }
